@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flutter Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav>
+        <div class="logo">Dev<span>Portfolio</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <p class="subtitle">Hello, I'm Fikri Haikal</p>
+            <h1>Flutter <span>Developer</span></h1>
+            <p class="description">Crafting stunning, responsive, and high-performance cross-platform applications.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </header>
+
+    <section id="projects" class="projects-section">
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="project-grid">
+            <!-- Project 1: Mcproc AdminHub -->
+            <div class="project-card reveal">
+                <div class="project-icon"><i class="fa-solid fa-satellite-dish"></i></div>
+                <h3>Mcproc AdminHub</h3>
+                <span class="badge">IoT Device Management</span>
+                <p>An application to manage and monitor ESP32 devices within a network.</p>
+
+                <div class="project-details">
+                    <h4><i class="fa-solid fa-crosshairs"></i> Overview</h4>
+                    <ul>
+                        <li>Manage ESP32 device configurations</li>
+                        <li>Update WiFi connection</li>
+                        <li>Real-time log monitoring</li>
+                        <li>Remote device reboot</li>
+                    </ul>
+
+                    <h4><i class="fa-solid fa-shield-halved"></i> Security & Discovery</h4>
+                    <ul>
+                        <li><strong>QR Code Secure Pairing:</strong> Encrypted QR decoding & verification via private
+                            key.</li>
+                        <li><strong>Network Broadcast Discovery:</strong> Auto-discovery via local WiFi broadcast
+                            scanning.</li>
+                    </ul>
+
+                    <h4><i class="fa-solid fa-layer-group"></i> Tech Stack</h4>
+                    <div class="tech-tags">
+                        <span>BLoC</span>
+                        <span>ScreenUtils</span>
+                        <span>Network Info Plus</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Smart Vending Machine -->
+            <div class="project-card reveal">
+                <div class="project-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                <h3>Smart Vending Machine</h3>
+                <span class="badge">System Control & Gateway</span>
+                <p>Android application acting as a control system and payment gateway for smart vending machines.</p>
+
+                <div class="project-details">
+                    <h4><i class="fa-solid fa-crosshairs"></i> Overview</h4>
+                    <ul>
+                        <li>QRIS payment interface</li>
+                        <li>Vending machine transaction controller</li>
+                        <li>Bridge between user, payment, and hardware</li>
+                    </ul>
+
+                    <h4><i class="fa-solid fa-bolt"></i> Key Features</h4>
+                    <ul>
+                        <li>QRIS payment integration</li>
+                        <li>Real-time transaction validation</li>
+                        <li>Secure command dispatch (dispense control)</li>
+                    </ul>
+
+                    <h4><i class="fa-solid fa-layer-group"></i> Tech Stack</h4>
+                    <div class="tech-tags">
+                        <span>Flutter (Android)</span>
+                        <span>BLoC</span>
+                        <span>Hardware Comm Layer</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Al-Qur'an App -->
+            <div class="project-card reveal">
+                <div class="project-icon"><i class="fa-solid fa-book-open"></i></div>
+                <h3>Al-Qur'an App</h3>
+                <span class="badge">Refactor Project</span>
+                <p>Digital Al-Qur'an application currently undergoing an architectural revamp.</p>
+
+                <div class="project-details">
+                    <h4><i class="fa-solid fa-crosshairs"></i> Overview</h4>
+                    <ul>
+                        <li>Improving scalability and maintainability</li>
+                        <li>Enhancing separation of concerns</li>
+                    </ul>
+
+                    <h4><i class="fa-solid fa-code-branch"></i> Migration Highlights</h4>
+                    <ul>
+                        <li>Migrating from <strong>GetX</strong> to <strong>BLoC</strong> & <strong>Clean
+                                Architecture</strong></li>
+                        <li>Domain, Data, and Presentation layer separation</li>
+                        <li>Predictable state & scalable routing</li>
+                    </ul>
+
+                    <h4><i class="fa-solid fa-layer-group"></i> Tech Stack</h4>
+                    <div class="tech-tags">
+                        <span>Flutter</span>
+                        <span>BLoC</span>
+                        <span>Clean Architecture</span>
+                        <span>GoRouter</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2>Let's build something amazing.</h2>
+        <a href="mailto:fikrihaikal568@gmail.com" class="btn">Get In Touch</a>
+        <p>&copy; 2026 Flutter Developer Portfolio. Built with HTML, CSS, & JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
